@@ -11,8 +11,14 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+<img width="413" height="207" alt="image" src="https://github.com/user-attachments/assets/ef898310-f63a-48d5-a02a-ae1d8e65b4d0" />
+
 
 ## Output
 
+<img width="607" height="87" alt="image" src="https://github.com/user-attachments/assets/4a064ab0-1d5b-4ca2-9225-76a82a05887d" />
+
+
 ## Result
+
+Thus the code is written and executed successfully
